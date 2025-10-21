@@ -1,0 +1,111 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f9fc;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #3384c2;
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.header-content img {
+  height: 60px;
+  border-radius: 50%;
+}
+
+.form-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  padding: 2rem;
+  width: 90%;
+  max-width: 400px;
+  margin: 2rem auto;
+}
+
+.form-card h2 {
+  text-align: center;
+  color: #3384c2;
+  margin-bottom: 1.5rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #3384c2;
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2873a6;
+}
+/* ===== ESTILOS PARA LA PÁGINA DE CATÁLOGO ===== */
+
+.bienvenida {
+  background-color: #e3f2fd;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  color: #0d47a1;
+}
+
+.categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.categoria {
+  background-color: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 220px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.categoria:hover {
+  transform: translateY(-5px);
+}
+
+.categoria h3 {
+  color: #0d47a1;
+  margin: 0;
+}
+
+footer {
+  background-color: #0d47a1;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}

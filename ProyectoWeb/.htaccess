@@ -1,0 +1,10 @@
+# Forzar HTTPS
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://dentalmarmajo.infinityfreeapp.com/$1 [R=301,L]
+
+# Evitar listar directorios
+Options -Indexes
+
+# Configuración de codificación UTF-8
+AddDefaultCharset UTF-8

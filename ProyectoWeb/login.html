@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Iniciar Sesión - Dental Marmajo</title>
+  <link rel="stylesheet" href="https://dentalmarmajo.infinityfreeapp.com/css/estilos.css" />
+  <style>
+    /* ===== ESTILOS ESPECÍFICOS PARA LOGIN ===== */
+    .form-card a {
+        color: #3384c2 !important;             
+        text-decoration: underline !important;  
+    }
+
+    .form-card a:hover {
+        color: #2873a6 !important;             /* color al pasar el mouse */
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <img src="https://dentalmarmajo.infinityfreeapp.com/logomarmajo.png" alt="Logo Dental Marmajo" />
+      <h1>Dental Marmajo</h1>
+    </div>
+  </header>
+
+  <div class="form-card">
+    <h2>Iniciar Sesión</h2>
+    <form action="https://dentalmarmajo.infinityfreeapp.com/login.php" method="POST">
+      <input type="email" name="correo_electronico" placeholder="Correo electrónico" required />
+      <input type="password" name="contrasena" placeholder="Contraseña" required />
+      <button type="submit">Ingresar</button>
+    </form>
+
+    <p><a href="https://dentalmarmajo.infinityfreeapp.com/recuperar_contraseña.php">¿Olvidaste tu contraseña?</a></p>
+    <p>¿No tienes cuenta? <a href="https://dentalmarmajo.infinityfreeapp.com/registro.html">Regístrate aquí</a></p>
+  </div>
+
+</body>
+</html>

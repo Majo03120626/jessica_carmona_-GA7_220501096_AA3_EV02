@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dental Marmajo - Inicio</title>
+
+  <!-- Bootstrap CSS -->
+   
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="https://dentalmarmajo.infinityfreeapp.com/css/estilos.css">
+
+  <style>
+    .categoria-icono img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background-color: #d4f5ef;
+      padding: 15px;
+      transition: transform 0.3s ease;
+    }
+    .categoria-icono img:hover {
+      transform: scale(1.1);
+    }
+    .marca-img {
+      max-height: 60px;
+      object-fit: contain;
+      border-radius: 20px;
+      padding: 5px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      background-color: white;
+    }
+    .marca-img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+    #carouselProductos img {
+      border-radius: 20px;
+      max-height: 400px;
+      object-fit: cover;
+    }
+    #btnSubir {
+      display: none;
+      position: fixed;
+      bottom: 40px;
+      right: 30px;
+      z-index: 99;
+      font-size: 20px;
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      padding: 12px 16px;
+      border-radius: 50%;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+      transition: background-color 0.3s ease;
+    }
+    #btnSubir:hover {
+      background-color: #005fa3;
+    }
+    #btnSubir i {
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/logomarmajo.png" alt="Logo" width="40" height="40" class="me-2 rounded-circle border border-light shadow-sm">
+      Dental Marmajo
+  </a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+  <span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+  <ul class="navbar-nav">
+
+    <!-- Iniciar sesión -->
+    <li class="nav-item">
+      <a class="nav-link active" href="https://dentalmarmajo.infinityfreeapp.com/login.html">
+        <i class="fas fa-sign-in-alt"></i> Iniciar sesión
+      </a>
+    </li>
+
+    <!-- Registrarse -->
+    <li class="nav-item">
+      <a class="nav-link" href="https://dentalmarmajo.infinityfreeapp.com/registro.html">
+        <i class="fas fa-user-plus"></i> Registrarse
+      </a>
+    </li>
+
+    <!-- Contáctanos -->
+    <li class="nav-item">
+      <a class="nav-link" href="#contacto">
+        <i class="fas fa-envelope"></i> Contáctanos
+      </a>
+    </li>
+
+  </ul>
+</div>
+  </div>
+</nav>
+
+<!-- HERO ASESORA -->
+<section class="bg-light py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center text-md-start">
+        <h2 class="text-primary mb-3">¿Tienes dudas?</h2>
+        <p class="lead">Escríbenos por WhatsApp y recibe asesoría personalizada</p>
+        
+        <!-- 🔗 BOTÓN DE WHATSAPP -->
+        <a href="https://dentalmarmajo.infinityfreeapp.com/whatsapp.html" 
+           class="btn btn-success btn-lg mt-3" 
+           target="_blank" 
+           rel="noopener noreferrer">
+          <i class="fab fa-whatsapp"></i> Chatea ahora
+        </a>
+      </div>
+
+      <div class="col-md-6 text-center">
+        <img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/asesora.png" 
+             alt="Asesora" 
+             class="img-fluid" 
+             style="max-height: 300px;">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CARRUSEL PRODUCTOS -->
+<div id="carouselProductos" class="carousel slide my-5 container" data-bs-ride="carousel" data-bs-interval="3000">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/Pieza de mano..jpeg" class="d-block w-100" alt="Pieza de mano.">
+    </div>
+    <div class="carousel-item">
+      <img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/Producto 1.jpeg" class="d-block w-100" alt="Producto 1">
+    </div>
+    <div class="carousel-item">
+      <img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/Producto 2.jpeg" class="d-block w-100" alt="Producto 2">
+    </div>
+    <!-- Agrega más items según las imágenes que tengas -->
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselProductos" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselProductos" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- CATEGORÍAS -->
+<section class="container py-5">
+  <h2 class="text-center text-primary mb-4">Productos por Especialidad</h2>
+  <div class="row text-center g-4">
+    <div class="col-6 col-md-3">
+      <div class="categoria-icono"><img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/odonto.png" class="img-fluid rounded-circle" alt="Odontología general"></div>
+      <p>Odontología general</p>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="categoria-icono"><img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/prosto.png" class="img-fluid rounded-circle" alt="Prostodoncia"></div>
+      <p>Prostodoncia</p>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="categoria-icono"><img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/perio.png" class="img-fluid rounded-circle" alt="Periodoncia"></div>
+      <p>Periodoncia</p>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="categoria-icono"><img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/orto.png" class="img-fluid rounded-circle" alt="Ortodoncia"></div>
+      <p>Ortodoncia</p>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="categoria-icono"><img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/endo.png" class="img-fluid rounded-circle" alt="Endodoncia"></div>
+      <p>Endodoncia</p>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="categoria-icono"><img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/odontopedi.png" class="img-fluid rounded-circle" alt="Odontopediatría"></div>
+      <p>Odontopediatría</p>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="categoria-icono"><img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/cirugia.png" class="img-fluid rounded-circle" alt="Cirugía"></div>
+      <p>Cirugía</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN DE MARCAS -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h3 class="text-center mb-3">Algunas de nuestras marcas</h3>
+    <p class="text-center mb-4">Traemos las mejores marcas para que siempre puedas ofrecer un servicio con los mejores estándares.</p>
+    <div class="row text-center g-3">
+      <div class="col-4 col-md-2"><img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/wood.png" class="img-fluid marca-img" alt="Woodpecker"></div>
+      <div class="col-4 col-md-2"><img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/3m.png" class="img-fluid marca-img" alt="3M"></div>
+      <div class="col-4 col-md-2"><img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/news.jpg" class="img-fluid marca-img" alt="New Stetic"></div>
+      <div class="col-4 col-md-2"><img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/ker.png" class="img-fluid marca-img" alt="Kerr"></div>
+      <div class="col-4 col-md-2"><img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/nsk.png" class="img-fluid marca-img" alt="NSK"></div>
+      <div class="col-4 col-md-2"><img src="https://dentalmarmajo.infinityfreeapp.com/imagenes/desnt.jpg" class="img-fluid marca-img" alt="Dentsply Maillefer"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN DE CONTACTO -->
+<section id="contacto" class="py-5">
+  <div class="container">
+    <h3 class="text-center mb-4">Contáctanos</h3>
+    <div class="row justify-content-center text-center">
+      <div class="col-md-4 mb-3">
+        <i class="fas fa-map-marker-alt fa-lg text-primary mb-2"></i>
+        <p>Calle 127 # 16-92, Bogotá</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <i class="fas fa-phone fa-lg text-primary mb-2"></i>
+        <p>+57 322 854 8584</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <i class="fas fa-envelope fa-lg text-primary mb-2"></i>
+        <p>contacto@dentalmarmajo.com</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOTÓN IR ARRIBA -->
+<button onclick="irArriba()" id="btnSubir" title="Ir arriba">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://dentalmarmajo.infinityfreeapp.com/js/scripts.js"></script>
+
+<!-- Scroll suave para anclas -->
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(enlace => {
+    enlace.addEventListener('click', function (e) {
+      const destino = document.querySelector(this.getAttribute("href"));
+      if (destino) {
+        e.preventDefault();
+        destino.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+
+  window.onscroll = function () {
+    const btn = document.getElementById("btnSubir");
+    btn.style.display = (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) ? "block" : "none";
+  };
+
+  function irArriba() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
